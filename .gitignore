@@ -31,7 +31,7 @@ dist
 **/Icon?
 **/.ignorePath/**
 **/.ignorePath
-
+.ignorePath/**
 ### Python ###
 __pycache__/
 *.py[cod]

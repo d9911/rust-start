@@ -6,27 +6,9 @@ static APP_NAME: &str = "Rust Learning App";
 
 // Подключаем модуль с уровнями сложности
 mod modules;
-// Оставляем оригинальную функцию для совместимости
-fn find_average(slice: &[f64]) -> f64 {
-    match slice.len() {
-        0 => 0.0,
-        n => slice.iter().copied().sum::<f64>() / n as f64,
-    }
-}
 
 fn main() {
     println!("🚀 Rust Learning - Модульная система по уровням сложности");
-    println!("{}", "=".repeat(60));
-    println!("Доступные команды:");
-    println!("1. Запустить все уровни: modules::run_all_examples()");
-    println!("2. Запустить конкретный уровень: modules::run_level(0-8)");
-    println!("3. Или измените код в main() для запуска нужного уровня");
-    println!("{}", "=".repeat(60));
-
-    // Используем константы и статические переменные
-    println!("📊 Информация о проекте:");
-    println!("   Максимальные очки: {}", MAX_POINTS);
-    println!("   Название приложения: {}", APP_NAME);
 
     // Примеры использования:
 
@@ -46,21 +28,17 @@ fn main() {
     // modules::run_level(6); // Обработка ошибок
     // modules::run_level(7); // Продвинутые концепции
     // modules::run_level(8); // Экспертный уровень
+    modules::run_level(11); // codewars 1 kyu
 
     // Раскомментируйте нужную строку выше для запуска
 
     // По умолчанию запускаем все уровни
-    println!("\n🎯 Запуск всех уровней:");
-    modules::run_all_examples();
-    
-    // Демонстрируем функцию find_average
-    let numbers = vec![1.0, 2.0, 3.0, 4.0, 5.0];
-    println!("\n📈 Демонстрация функции find_average:");
-    println!("   Среднее значение [1.0, 2.0, 3.0, 4.0, 5.0]: {:.2}", find_average(&numbers));
-    
+    // println!("\n🎯 Запуск всех уровней:");
+    // modules::run_all_examples();
+
     // Демонстрируем функцию run_level
-    println!("\n🎯 Демонстрация запуска конкретного уровня:");
-    println!("   Для запуска уровня 1 используйте: modules::run_level(1);");
+    // println!("\n🎯 Демонстрация запуска конкретного уровня:");
+    // println!("   Для запуска уровня 1 используйте: modules::run_level(1);");
     // modules::run_level(1); // Раскомментируйте для демонстрации
 }
 
